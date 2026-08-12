@@ -1,0 +1,6 @@
+{
+  "name": "SkyMart",
+  "description": "Modern e-commerce platform with products filter, cart drawer, and interactive shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
